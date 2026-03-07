@@ -1,0 +1,75 @@
+<?xml
+    version = '1.0'
+    encoding = 'UTF-8'
+    standalone = 'no'
+?>
+<package
+    format = '1'
+    xmlns = 'https://wiki.freecad.org/Package_Metadata'
+>
+
+    <!--[ Versions ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
+
+    <freecadmin>1.1.0</freecadmin>
+    <pythonmin>3.13</pythonmin>
+    <version>0.1.0</version>
+    <date>2026-03-06</date>
+
+    <!--[ Info ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
+
+    <description>Collection of community contributed parts.</description>
+    <name>Parts Library</name>
+
+    <!--[ Tags ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
+
+    <tag>Collection</tag>
+    <tag>Examples</tag>
+    <tag>Part</tag>
+
+    <!--[ Licenses ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
+
+    <license
+        file = 'LICENSE-Addon'
+    >LGPL-2.1-or-later</license>
+
+    <license
+        file = 'LICENSE-Parts'
+    >CC-BY-3.0</license>
+
+    <!--[ Icon ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
+
+    <icon>Resources/Icons/Addon.svg</icon>
+
+    <!--[ Urls ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
+
+    <url
+        type = 'documentation'
+    >https://github.com/FreeCAD/FreeCAD-library</url>
+
+    <url
+        branch = 'master'
+        type = 'repository'
+    >https://github.com/FreeCAD/FreeCAD-library</url>
+
+    <url
+        type = 'bugtracker'
+    >https://github.com/FreeCAD/FreeCAD-library/issues</url>
+
+    <url
+        type = 'readme'
+    >https://github.com/FreeCAD/FreeCAD-library/blob/master/Resources/Documents/Overview.md</url>
+
+    <!--[ Content ]――――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
+
+    <content>
+
+        <other/>
+
+        <macro>
+            <subdirectory>.</subdirectory>
+            <file>PartsLibrary.FCMacro</file>
+        </macro>
+
+    </content>
+
+</package>
